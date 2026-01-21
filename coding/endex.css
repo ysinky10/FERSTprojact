@@ -1,0 +1,203 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+body {
+  overflow-x: hidden;
+}
+
+
+nav{
+   width: 100%;
+   z-index: 999; 
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+
+}
+
+nav ul li{
+    justify-content: space-between;
+    margin-left: 70px;
+    margin-right: 50px;
+    text-decoration: none;
+    display: inline-block;
+    align-items: center;
+    
+    text-decoration-style: none;
+    padding: 20px;
+   
+}
+nav ul li a{
+    text-decoration: none;
+    
+    font-size: 20px;
+    font-weight: bold;
+    color:  #a27f60
+;
+}
+nav ul li a:hover{
+    color: #5c3f2d;
+}
+nav .logo{
+   margin-left: 50px;
+    padding: 20px;
+    font-weight: 900;
+    font-size: 40px;
+    color:#a27f60 ;
+
+}
+.bac{
+    background-size: cover;
+    background-image: url(/img/allan-lainez-LrIhMf25ZiM-unsplash.jpg);
+  background-color: black;
+    width: 80%;
+    margin-left: 10%;
+    height: 700px;
+    position: relative;
+    margin-top: 100px;
+
+   
+ 
+}
+.bac h2{
+    position: absolute;
+    left: 25%;
+    bottom: 300px;
+    color: #fefcf9;
+    font-size: 60px;
+    font-weight: 900;
+  
+
+}
+.bac .click{
+    position: absolute;
+    bottom: 30%;
+    left: 45%;
+    font-size: 20px;
+    font-weight: bold;
+    color: #fefcf9;
+    background-color: #a27f60;
+    padding: 20px;
+    border-bottom-style: none;
+    border-radius: 30px;
+}
+.bac .click:hover{
+    background-color:#5c3f2d
+ ;
+}
+.prodact{
+    width: 100%;
+    margin-top:  30px; 
+    margin-left:43%;
+    font-size: 80px;;
+    color: #a27f60a3;
+    font-weight: bold;
+    
+}
+.cards{
+   display: flex;
+    flex-wrap: wrap;
+    width: 90%;
+    margin: 100px;
+    margin-left:7%;
+
+
+}
+.cards .card{
+  
+    width:19%;
+    margin-left:2.25% ;
+    margin-right: 2.25%;
+    height: 200px;
+    border: solid 1px #5c3f2d;
+    border-radius: 5px;
+    margin-bottom: 40px;
+    padding: 5px;
+
+}
+
+.cards .card img{
+    width: 100%;
+    height: 50%;
+
+}
+.cards .card p{
+    width: 50%;
+    color: #5c3f2d;
+   
+}
+.cards .card h4{
+    color: #786d64b3;
+    text-decoration: line-through;
+    
+}
+.about{
+    margin-bottom: 20px;
+    overflow: hidden;
+    margin-top: 100px;
+}
+ .about .sc{
+    float: left;
+    width:75%;
+    padding: 10px ;
+    font-size: 20px;
+    background-color:  #fefcf9;
+    border-left: #5c3f2d 6px solid;
+ }
+ .about .fr{
+    width: 50px;
+    margin-right: 20px;
+    text-align: center;
+    font-size: 50px;
+    height: 55.5px;
+    float: left;
+    padding: 10px;
+     background-color: #fefcf9;
+
+    margin: 20px;
+    
+ }
+ 
+ table {
+     margin-right: 50px;
+    margin-top: 50px;
+  border-collapse: collapse;
+  width: 100%;
+  height: 400px;
+  background-color: #5c3f2d;
+}
+
+td, th {
+ 
+  padding: 10px;
+  text-align: center;
+}
+table tr .ty{
+    border-radius: 15px;
+    background-color: #a27f60;
+    color: #fefcf9;
+}
+table .bot{
+    font-weight: 900;
+    padding: 20px;
+    color: #fefcf9;
+    border-radius: 20px;
+    background-color: #a27f60;
+
+}
+
+
+
+
